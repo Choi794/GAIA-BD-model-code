@@ -1,0 +1,199 @@
+country,NumHexagons,Fold
+Russia,1758,1
+Canada,1128,2
+United States,695,3
+China,519,4
+Australia,435,5
+Brazil,391,5
+Greenland,337,4
+Indonesia,201,3
+Kazakhstan,178,5
+India,172,4
+Argentina,161,3
+Mexico,128,5
+Algeria,112,4
+Norway,99,3
+"Congo, Dem. Rep. of the",96,2
+Saudi Arabia,94,5
+Mongolia,91,4
+Iran,88,3
+Libya,85,2
+Sudan,80,5
+South Africa,70,4
+Chile,67,3
+Peru,66,2
+Angola,58,4
+Japan,56,5
+Chad,56,3
+Egypt,56,2
+Colombia,55,4
+France,54,5
+Mali,53,3
+Papua New Guinea,52,2
+Sweden,52,4
+Spain,51,5
+United Kingdom,50,3
+Mauritania,49,2
+Turkiye,49,4
+Niger,49,5
+New Zealand,48,3
+Bolivia,47,2
+Mozambique,46,4
+Ethiopia,46,5
+Venezuela,46,3
+Morocco,44,2
+Tanzania,44,1
+Philippines,44,4
+Pakistan,44,5
+Nigeria,43,3
+Namibia,42,2
+Finland,42,1
+Ukraine,42,4
+Madagascar,41,5
+Somalia,38,1
+Myanmar,36,3
+Afghanistan,34,2
+Zambia,34,1
+Italy,34,2
+Yemen,29,1
+Germany,28,3
+Thailand,28,5
+Turkmenistan,28,4
+Botswana,27,1
+Malaysia,27,2
+Kenya,26,3
+Central African Rep.,26,4
+S. Sudan,26,5
+Uzbekistan,26,1
+Vietnam,22,2
+Greece,22,1
+Iceland,22,3
+Oman,21,4
+Cameroon,21,5
+Iraq,20,1
+Poland,20,2
+Cuba,19,1
+Paraguay,18,3
+Ecuador,18,4
+Romania,17,5
+Portugal,17,2
+Zimbabwe,17,1
+Belarus,16,3
+Ivory Coast,15,1
+Solomon Islands,15,5
+"Congo, Republic of",15,4
+Tunisia,14,2
+Gabon,13,1
+Burkina Faso,13,3
+Laos,12,2
+Bahamas,12,5
+Guinea,12,4
+Ghana,12,1
+Cambodia,11,1
+S. Korea,11,2
+Uruguay,11,5
+Syria,10,3
+Ireland,10,4
+Senegal,10,1
+Guyana,10,2
+Kyrgyzstan,10,3
+N. Korea,9,4
+Vanuatu,9,5
+Bangladesh,9,1
+Nicaragua,9,2
+Uganda,9,4
+Eritrea,8,1
+Honduras,8,5
+Panama,8,3
+Azerbaijan,8,2
+Tajikistan,8,1
+Sri Lanka,8,3
+New Caledonia,7,5
+Georgia,7,4
+Croatia,7,1
+Denmark,7,2
+Suriname,7,5
+Nepal,7,4
+Liberia,6,3
+French Guiana,6,1
+French Polynesia,6,2
+Bulgaria,6,5
+Costa Rica,6,3
+Latvia,6,4
+Fiji,6,1
+Cabo Verde,6,2
+Lithuania,6,3
+Austria,6,5
+Hungary,6,4
+Jordan,5,1
+Dominican Rep.,5,2
+Netherlands,5,1
+Czech Rep.,5,5
+Guatemala,5,3
+Malawi,5,4
+Estonia,5,2
+United Arab Emirates,5,1
+Haiti,4,3
+Togo,4,5
+Maldives,4,4
+Marshall Islands,4,2
+Tonga,4,1
+Slovakia,4,5
+"Micronesia, Fed. States of",4,3
+Serbia,4,4
+Jamaica,3,1
+Switzerland,3,2
+Mauritius,3,5
+Sierra Leone,3,3
+Faroe Islands,3,4
+Comoros,3,1
+Samoa,3,2
+Guinea Bissau,3,3
+Israel,3,5
+Equatorial Guinea,3,4
+Benin,3,1
+Bhutan,2,2
+Timor-Leste,2,1
+Trinidad and Tobago,2,5
+Northern Mariana Islands,2,3
+Bosnia and Herz.,2,4
+Cyprus,2,2
+Belgium,2,1
+Moldova,2,5
+Djibouti,2,3
+Seychelles,2,4
+Montenegro,2,2
+Sao Tome and Principe,2,1
+Kuwait,2,3
+Turks and Caicos Islands,2,5
+Puerto Rico,2,4
+Albania,2,2
+Belize,2,1
+Qatar,2,5
+North Macedonia,1,3
+Kiribati,1,4
+Gambia,1,2
+Barbados,1,1
+Antigua and Barbuda,1,3
+Kosovo,1,4
+Curacao,1,5
+Palau,1,2
+Brunei Darussalam,1,1
+Armenia,1,3
+Burundi,1,4
+Cayman Islands,1,5
+Aruba,1,2
+Tuvalu,1,1
+American Samoa,1,3
+Saint Kitts and Nevis,1,4
+Guam,1,5
+Bermuda,1,2
+Lesotho,1,1
+El Salvador,1,3
+Slovenia,1,4
+Nauru,1,5
+Rwanda,1,2
+St. Vincent and the Grenadines,1,1
+Malta,1,3
+Grenada,1,4
+Dominica,1,5
