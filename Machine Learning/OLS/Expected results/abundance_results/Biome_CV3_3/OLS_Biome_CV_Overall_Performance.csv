@@ -1,0 +1,2 @@
+Method,Model,N,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds
+Biome leave-one-biome-out CV (OLS; no inner tuning),OLS,9165,0.0623244590219768,3.63084437680157,2.95772315464534,0.164566300877649,9,

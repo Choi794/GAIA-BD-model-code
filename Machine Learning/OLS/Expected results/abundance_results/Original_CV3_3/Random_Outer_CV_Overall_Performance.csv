@@ -1,0 +1,2 @@
+Method,Model,N,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds
+Random 5-fold outer CV (OLS; no inner tuning),OLS,9712,0.335221439114876,3.02068537747761,2.36154142334471,0.335569343469792,5,
