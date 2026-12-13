@@ -14,7 +14,7 @@ library(countrycode)
 
 # 1. Settings
 input_file <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/data/Abundance_covariate_new14.csv"
-output_dir <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/data/SVR/abundance_final/Continent_CV3_2"
+output_dir <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/data/SVR/abundance_final/Continent_CV3_3"
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 seed <- 88779L
 outer_k <- 6L
