@@ -1,0 +1,2 @@
+Model,Method,N,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds
+XGBoost,Leave-One-Biome-Out CV (inner random 5-fold),9165,0.541312360149276,2.14313380797469,1.62889936941742,0.633495080418958,9,5
