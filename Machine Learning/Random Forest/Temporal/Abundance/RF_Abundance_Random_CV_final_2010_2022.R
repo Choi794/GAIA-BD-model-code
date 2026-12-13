@@ -14,7 +14,7 @@ library(ggExtra)
 
 # 1. Configuration
 input_file <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/temporal/RF_abundance/Abundance_covariate_new14_2010_2022.csv"
-output_dir <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/temporal/RF_abundance/RF_abundance_results2/Random_CV3"
+output_dir <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/temporal/RF_abundance/RF_abundance_results/Random_CV3"
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 seed <- 88779L
 outer_k <- 5L
