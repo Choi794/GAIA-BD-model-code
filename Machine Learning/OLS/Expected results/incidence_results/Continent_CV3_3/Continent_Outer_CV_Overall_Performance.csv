@@ -1,0 +1,2 @@
+Method,Model,N,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds,NumCountries,NumContinents
+Continent 6-fold outer CV (OLS; no inner tuning),OLS,9712,0.454627571525874,2.41718624114181,1.93323191839947,0.482802951886898,6,,198,6

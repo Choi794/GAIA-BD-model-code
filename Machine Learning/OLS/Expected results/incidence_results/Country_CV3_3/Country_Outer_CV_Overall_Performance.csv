@@ -1,0 +1,2 @@
+Method,Model,N,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds,NumCountries
+Country 5-fold outer CV (OLS; no inner tuning),OLS,9712,0.532983458971269,2.23681288541091,1.77343328253642,0.543481903812709,5,,198
