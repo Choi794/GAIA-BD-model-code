@@ -14,7 +14,7 @@ library(countrycode)
 
 # 1. Paths and settings
 input_file <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/temporal/RF_incidence/Incidence_covariate_new14_2010_2022.csv"
-output_dir <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/temporal/RF_incidence/RF_incidence_results_new14/Continent_CV4"
+output_dir <- "E:/GAIA_BD/The Biodiversity Knowledge Paradox/Revision/temporal/RF_incidence/RF_incidence_results/Continent_CV4"
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 seed <- 88779L
 outer_k <- 6L
