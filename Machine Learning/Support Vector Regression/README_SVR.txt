@@ -1,0 +1,82 @@
+# GAIA-BD support vector regression analyses
+
+Eight R scripts model hexagon-level observation counts separately for incidence and tree-abundance data. Each dataset is evaluated under four nested cross-validation (CV) schemes. The response is `log_NO = log1p(NO)`, the natural logarithm of one plus the observation count.
+
+## Requirements
+
+Use R 4.2.2. The accompanying manuscript reports the package versions used in the analyses. Install those versions when reproducing the reported results. All scripts use `data.table`, `caret`, `kernlab`, `ggplot2`, and `ggExtra`. The Continent CV scripts use `countrycode`.
+
+To install the packages with the default versions available from your configured repository, run:
+
+```r
+install.packages(c("data.table", "caret", "kernlab", "ggplot2", "ggExtra", "countrycode"))
+```
+
+## Input data
+
+- Incidence: `Incidence_covariate_new14.csv`
+- Tree abundance: `Abundance_covariate_new14.csv`
+
+Each CSV must contain the numeric observation count `NO` and the 43 numeric predictor columns listed in `independent_vars` in the scripts. Model fitting uses rows with complete, finite values for the response and predictors. Nonmissing counts must be finite and nonnegative.
+
+- `country` is required for country and continent CV. Rows without a country label are excluded from these analyses.
+- `BM` is required for biome CV. The scripts exclude missing and non-finite codes and, under the supplied settings, `BM = 0`. The retained codes determine the number of outer folds.
+- `hexID` is retained in prediction outputs when available. Country, biome, and hexagon identifiers serve as grouping or output fields.
+
+## Cross-validation design
+
+- **Random**
+  - Outer: Five random folds stratified by the response for performance evaluation.
+  - Inner: Five random folds stratified by the response within each outer training set for tuning.
+- **Country**
+  - Outer: Five folds that keep all hexagons assigned to the same country together.
+  - Inner: Five country-grouped folds within each outer training set.
+- **Continent**
+  - Outer: Six folds, each holding out one continent group.
+  - Inner: Five folds, each holding out one of the remaining continent groups.
+- **Biome**
+  - Outer: One fold per retained biome, with each held out in turn.
+  - Inner: Five random folds stratified by the response within each outer training set.
+
+The continent scripts use UN M49-based geographic groups and include explicit mappings for country and territory names. Kosovo is assigned to Europe as an analysis-specific exception.
+
+## Model fitting and tuning
+
+The scripts fit support vector regression (SVR) with a radial basis function kernel using `caret::train(method = "svmRadial")` and `kernlab`. The model centers and scales predictors using the training data for each inner resample. When refitting on an outer training set, it estimates the preprocessing parameters from that full training set and applies them to the held-out predictors.
+
+The tuning grid contains 12 combinations.
+
+- `sigma`: 0.01, 0.05, 0.1
+- `C`: 4, 8, 16, 32 (`2^(2:5)`)
+
+The scripts select hyperparameters by inner-CV RMSE, refit the selected model on the full outer training set, and predict the held-out fold. The scripts use seed `88779`.
+
+## Run the analyses
+
+1. Download the two input CSVs and place them in a local data directory.
+2. In each script, set `input_file` to the appropriate CSV and `output_dir` to a writable directory. The supplied scripts use machine-specific paths. Use separate output directories for each dataset and scheme.
+3. From the directory containing the scripts, run the following commands with `Rscript`. Use the actual script filenames if they differ from those shown here.
+
+```sh
+Rscript SVR_Incidence_Random_CV_final.R
+Rscript SVR_Incidence_Country_CV_final.R
+Rscript SVR_Incidence_Continent_CV_final.R
+Rscript SVR_Incidence_Biome_CV_final.R
+
+Rscript SVR_Abundance_Random_CV_final.R
+Rscript SVR_Abundance_Country_CV_final.R
+Rscript SVR_Abundance_Continent_CV_final.R
+Rscript SVR_Abundance_Biome_CV_final.R
+```
+
+For a single dataset and scheme, run its corresponding command. For example, run the incidence Random CV script with `Incidence_covariate_new14.csv` to generate its performance summary, predictions, tuning results, and observed-versus-predicted plot. Runtime depends on the dataset, CV scheme, and hardware.
+
+## Outputs
+
+Each script writes the pooled outer-fold predictions, inner-CV tuning results, an overall performance summary, and an observed-versus-predicted JPEG with marginal density plots to `output_dir`. All scripts also save fold assignments. The country and continent scripts save fold summaries. The continent scripts save the geographic mapping, and the biome scripts save the counts by retained biome code.
+
+The performance CSV reports `R2`, `RMSE`, and `MAE` on the `log1p(NO)` scale. These metrics are calculated from pooled outer-fold predictions. The `R2` column is calculated as one minus the residual sum of squares divided by the total sum of squares around the pooled observed mean. `Correlation_R2` is the squared correlation between observed and predicted values.
+
+## License and code availability
+
+The code is released under the MIT License and is available in the [GAIA-BD model code repository](https://github.com/Choi794/GAIA-BD-model-code).
