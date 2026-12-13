@@ -1,0 +1,2 @@
+Method,N,NumCountries,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds,NumTrees
+Country Nested 5x5-fold CV,9712,198,0.607801618331555,2.04982328913979,1.60193104438452,0.625253482173829,5,5,500
