@@ -79,7 +79,7 @@ def process(fn):
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
-        raise SystemExit("Usage: python Inventory_completeness_direct.py START STOP")
+        raise SystemExit("Usage: python Inventory_completeness_final.py START STOP")
     start, stop = int(sys.argv[1]), int(sys.argv[2])
     if start < 0 or stop <= start:
         raise SystemExit("Require 0 <= START < STOP.")
