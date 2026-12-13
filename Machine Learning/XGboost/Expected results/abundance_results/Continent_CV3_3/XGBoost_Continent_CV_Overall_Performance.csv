@@ -1,0 +1,2 @@
+Model,Method,N,NumCountries,NumContinents,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds
+XGBoost,Continent Nested 6x5-fold CV,9712,198,6,0.0773044072483293,3.55873962355017,2.52059351380167,0.0945592167674428,6,5

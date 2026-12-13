@@ -1,0 +1,2 @@
+Model,Method,N,NumCountries,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds
+XGBoost,Country Nested 5x5-fold CV,9712,198,0.189059050755894,3.33627319587498,2.3573623544086,0.194722613979195,5,5
