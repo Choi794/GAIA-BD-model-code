@@ -1,0 +1,2 @@
+Method,N,R2,RMSE,MAE,Correlation_R2,OuterFolds,InnerFolds,NumTrees,IncludeBMZero
+Leave-One-Biome-Out Spatial Block CV,9165,0.308757305542483,3.11742933774669,2.55341706070886,0.385454243918587,9,5,500,FALSE
