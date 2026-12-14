@@ -80,3 +80,6 @@ The performance CSV reports `R2`, `RMSE`, and `MAE` on the `log1p(NO)` scale. Th
 ## License and code availability
 
 The code is released under the MIT License and is available in the [GAIA-BD model code repository](https://github.com/Choi794/GAIA-BD-model-code).
+
+- **Typical installation time:** Approximately 5 minutes to install the required R packages on [OS], with R 4.2.2 already installed.
+- **Demo run time:** Approximately 3 hour to run the incidence Random CV demo with Abundance_covariate_new14.csv or Incidence_covariate_new14.csv on [CPU, RAM, OS].
