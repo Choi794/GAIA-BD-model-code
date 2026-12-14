@@ -1,6 +1,6 @@
 import os
 
-input_file = 'E:/Purdue/Biodiversity paper/Posible datasets/ALL_GBIF_Occurrences/occurrence.txt'
+input_file = 'E:/Purdue/Biodiversity paper/Posible datasets/ALL_GBIF_Occurrences/test.txt'
 output_dir = 'E:/Purdue/Biodiversity paper/Posible datasets/ALL_GBIF_Occurrences/split'
 
 os.makedirs(output_dir, exist_ok=True)
@@ -8,7 +8,7 @@ os.makedirs(output_dir, exist_ok=True)
 n_file = 1
 output_file = f'{output_dir}/{n_file}.txt'
 cnt = 0
-chunk = 10000000
+chunk = 2
 
 with open(input_file, 'r', encoding='utf-8') as open_file:
     for line in open_file:
