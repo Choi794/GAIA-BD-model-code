@@ -57,3 +57,13 @@ This script is released under the MIT License.
 ## Code Availability
 The script for splitting the GBIF occurrence file is available at
 https://github.com/Choi794/GAIA-BD-model-code
+
+
+## Installation and Runtime
+
+The script uses only the Python standard library. No additional
+packages need to be installed once Python is available.
+
+Splitting the full 2.9 TB GBIF occurrence file used in this study took
+several days. Runtime depends on the input file size and the read and
+write speeds of the storage drives.
