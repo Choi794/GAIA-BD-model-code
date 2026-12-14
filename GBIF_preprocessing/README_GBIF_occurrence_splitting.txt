@@ -18,7 +18,8 @@ The input is the uncompressed GBIF occurrence.txt file. The script
 reads it as UTF-8 text. The input used in this study was approximately
 2.9 TB and contained 2,607,918,193 rows.
 
-Obtain the input file separately using the GBIF download cited below.
+Because of its size, the uncompressed occurrence.txt file is not included in this repository. 
+To obtain the input file, use the GBIF download cited below.
 
 ## Usage
 1. Open split_gbif_occurrence.py in a text editor.
