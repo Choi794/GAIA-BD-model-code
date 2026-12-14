@@ -103,3 +103,6 @@ This code is released under the MIT License.
 ## Code Availability
 The code used to generate the results in this study is available at:
 https://github.com/Choi794/GAIA-BD-model-code
+
+- **Typical installation time:** Approximately 5 minutes to install the required Python packages on [OS], with Python 3.13.14 already installed.
+- **Demo run time:** Approximately 10 minutes  to run the incidence Random CV demo with hexID_all3749_inventory_completeness.csv, hexID_all3750_inventory_completeness.csv or hexID_all3751_inventory_completeness.csv on [CPU, RAM, OS].
