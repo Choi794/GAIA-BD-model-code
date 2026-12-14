@@ -61,9 +61,11 @@ https://github.com/Choi794/GAIA-BD-model-code
 
 ## Installation and Runtime
 
-The script uses only the Python standard library. No additional
-packages need to be installed once Python is available.
+No package installation is required. The original analysis was run with Python 3.12.1. The script also runs with Python 3.13.14 and requires only the Python standard library.
 
-Splitting the full 2.9 TB GBIF occurrence file used in this study took
-several days. Runtime depends on the input file size and the read and
-write speeds of the storage drives.
+For the original analysis, `chunk` was set to `10000000` lines per output
+file. Splitting the full 2.9 TB GBIF occurrence file took several days.
+
+For the demo, set `input_file` to `test.txt`, choose a new or empty output
+directory, and set `chunk` to `2` lines per output file. The demo completes
+in under 5 minutes on a standard desktop computer.
